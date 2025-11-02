@@ -1,0 +1,7 @@
+flask
+pandas
+matplotlib
+ipywidgets
+kagglehub
+fhirclient
+voila
